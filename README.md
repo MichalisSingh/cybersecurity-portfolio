@@ -2,7 +2,7 @@
 
 **Aspiring Cybersecurity Professional | Targeting SOC Analyst Roles**
 
-📍 Adelaide, South Australia | 📧 your.email@example.com | 🔗 [LinkedIn](https://www.linkedin.com/in/michalis-singh/)
+📍 Adelaide, South Australia | 📧 michalis.singh@gmail.com | 🔗 [LinkedIn](https://www.linkedin.com/in/michalis-singh/)
 
 ---
 
