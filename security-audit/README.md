@@ -45,7 +45,7 @@ The audit followed the **Identify** function of the NIST CSF: assess existing as
 
 | File | Description |
 |---|---|
-| [`botium-toys-audit.md`](./botium-toys-audit.md) | Completed controls and compliance checklist with findings and recommendations |
+| [`botium-toys-security-audit.md`](./botium-toys-security-audit.md) | Completed controls and compliance checklist with findings and recommendations |
 
 ---
 
