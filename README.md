@@ -29,7 +29,7 @@ I am a problem-solving, analytically minded aspiring cybersecurity professional 
 | Project | Description | Status |
 |---|---|---|
 | [Professional Statement](./google-cybersecurity/professional-statement.md) | A brief statement of my strengths, values, and goals in cybersecurity | ✅ Complete |
-| [Security Audit](./google-cybersecurity/security-audit/) | Internal security audit applying frameworks and controls | 🔲 In progress |
+| [Security Audit](./security-audit/) | Internal security audit applying frameworks and controls | 🔲 In progress |
 | [Network Analysis](./google-cybersecurity/network-analysis/) | Analysis of network structure and security | 🔲 Planned |
 | [Linux File Permissions](./google-cybersecurity/linux-file-permissions/) | Managing file permissions using Linux commands | 🔲 Planned |
 | [SQL Queries](./google-cybersecurity/sql-queries/) | Applying filters to SQL queries for security data | 🔲 Planned |
@@ -60,4 +60,4 @@ I am a problem-solving, analytically minded aspiring cybersecurity professional 
 
 ## Contact
 
-Feel free to reach out via [LinkedIn](https://linkedin.com/in/yourprofile) or [email](mailto:your.email@example.com).
+Feel free to reach out via [LinkedIn](https://www.linkedin.com/in/michalis-singh/) or [email](michalis.singh@gmail.com).
