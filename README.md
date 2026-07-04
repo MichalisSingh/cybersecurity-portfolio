@@ -16,7 +16,7 @@ with hands-on practical experience through an active home SOC lab
 environment.
 
 My homelab runs Kali Linux, Windows Server 2019, and Wazuh SIEM across 
-a segmented virtual network — where I simulate real-world attacks and 
+a segmented virtual network - where I simulate real-world attacks and 
 practice detecting, investigating, and documenting them as a SOC analyst 
 would. This hands-on approach drives my understanding of threat detection, 
 log analysis, and incident response beyond what certifications alone can 
