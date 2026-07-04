@@ -8,7 +8,24 @@
 
 ## About Me
 
-I am a problem-solving, analytically minded aspiring cybersecurity professional committed to continuous learning. I'm drawn to the challenge of identifying and stopping threats before they cause harm, and I'm currently working toward an entry-level SOC analyst role, where I can apply that analytical mindset to monitoring, detection, and incident response to help organizations strengthen their security posture and protect the people who rely on them.
+I am an aspiring cybersecurity professional with a strong focus on 
+defensive security and SOC operations. Currently completing a Bachelor 
+of Computer Science at the University of Adelaide alongside the Google 
+Cybersecurity Professional Certificate, I combine academic foundations 
+with hands-on practical experience through an active home SOC lab 
+environment.
+
+My homelab runs Kali Linux, Windows Server 2019, and Wazuh SIEM across 
+a segmented virtual network — where I simulate real-world attacks and 
+practice detecting, investigating, and documenting them as a SOC analyst 
+would. This hands-on approach drives my understanding of threat detection, 
+log analysis, and incident response beyond what certifications alone can 
+provide.
+
+I am drawn to the challenge of identifying threats before they cause harm 
+and am actively working toward an entry-level SOC analyst role where I can 
+apply my analytical mindset to protect the people and systems that 
+organizations depend on.
 
 ---
 
