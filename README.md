@@ -15,8 +15,8 @@ I am a problem-solving, analytically minded aspiring cybersecurity professional 
 ## Skills
 
 - **Security Fundamentals:** CISSP security domains, frameworks & controls, risk assessment
-- **SOC-Relevant:** Threat detection, log analysis, SIEM monitoring *(developing via homelab)*, incident triage
-- **Tools & Languages:** Linux, SQL, Python *(in progress)*
+- **SOC-Relevant:** Threat detection, log analysis, SIEM monitoring (Wazuh), incident triage, incident response
+- **Tools & Languages:** Linux, SQL, Python *(in progress)*, Wazuh, VirtualBox
 - **Concepts:** Threat identification, vulnerability assessment, incident response, security audits
 
 *This section will grow as I progress through the Google Cybersecurity Certificate.*
@@ -42,11 +42,18 @@ I am a problem-solving, analytically minded aspiring cybersecurity professional 
 | [Study Notes](./security-plus/notes/) | Domain-by-domain notes and summaries | 🔲 Planned |
 | [Practice Labs](./security-plus/labs/) | Hands-on exercises supporting exam objectives | 🔲 Planned |
 
-### Homelab
+### Homelab — Home SOC Lab
 | Project | Description | Status |
 |---|---|---|
-| [Homelab Overview](./homelab/README.md) | Architecture, tools, and goals for my home lab environment | 🔲 Planned |
-| [Build Logs](./homelab/build-logs/) | Setup notes, configurations, and lessons learned | 🔲 Planned |
+| [Lab Overview & Architecture](./homelab/README.md) | Network topology, VM setup, tools used | ✅ Complete |
+| [Wazuh SIEM Setup](./homelab/setup/wazuh-install.md) | Installing and configuring Wazuh on Ubuntu Server | ✅ Complete |
+| [Nmap Reconnaissance](./homelab/attack-simulations/nmap-scan/) | Port scanning Metasploitable, detecting in Wazuh | 🔲 Planned |
+| [SSH Brute Force](./homelab/attack-simulations/ssh-bruteforce/) | Hydra attack simulation + Wazuh alert detection | 🔲 Planned |
+| [Windows Server Attack](./homelab/attack-simulations/windows-server/) | Kali attacking Windows Server 2019, registry detection | 🔲 Planned |
+| [IR-001 Port Scan](./homelab/incident-reports/IR-001-portscan.md) | Incident response report for reconnaissance activity | 🔲 Planned |
+| [IR-002 Brute Force](./homelab/incident-reports/IR-002-bruteforce.md) | Incident response report for brute force attack | 🔲 Planned |
+| [Custom Detection Rules](./homelab/detection-rules/) | Custom Wazuh rules written to detect specific attacks | 🔲 Planned |
+| [Log Parser Script](./homelab/scripts/log-parser.py) | Python script to parse and summarize Wazuh alerts | 🔲 Planned |
 
 ---
 
