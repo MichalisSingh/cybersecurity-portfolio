@@ -130,7 +130,7 @@ Python scripts built to automate common SOC analyst tasks.
 | Phase | Description | Status |
 |---|---|---|
 | Phase 1 | Lab build — VMs, networking, Wazuh SIEM | ✅ Complete |
-| Phase 2 | Windows Server 2019 setup + Wazuh agent | 🔄 In progress |
+| Phase 2 | Windows Server 2019 setup + Wazuh agent | ✅ Complete |
 | Phase 3 | Attack simulations | 🔲 Planned |
 | Phase 4 | Custom Wazuh detection rules | 🔲 Planned |
 | Phase 5 | Incident response reports | 🔲 Planned |
